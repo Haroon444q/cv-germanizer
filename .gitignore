@@ -1,0 +1,10 @@
+cv_audit_tmp/
+__pycache__/
+*.pyc
+.DS_Store
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz

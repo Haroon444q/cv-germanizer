@@ -1,0 +1,162 @@
+%-------------------------
+% German CV (Lebenslauf) in LaTeX - Dummy Critique Test (Daniela Morales)
+% Clean DIN A4 ATS-friendly layout; zero personal data from workspace owner.
+%-------------------------
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[ngerman]{babel}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\input{glyphtounicode}
+
+%----------PAGE LAYOUT----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+%----------PAGE MARGINS----------
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1pt}
+\renewcommand{\baselinestretch}{1.04}
+
+%----------SECTIONS----------
+\titleformat{\section}
+  {\vspace{2pt}\scshape\raggedright\large}
+  {}{0em}{}[\color{black}\titlerule]
+
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+\pdfgentounicode=1
+
+%----------COMMANDS----------
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{1pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & \small#2 \\
+  \end{tabular*}\vspace{1pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.15in,label={},itemsep=4pt,topsep=3pt,parsep=0pt]
+}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[leftmargin=0.2in,itemsep=2pt,topsep=2pt,parsep=0pt]
+}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{2pt}}
+
+\begin{document}
+
+%----------HEADER----------
+\begin{center}
+  \textbf{\Huge \scshape Daniela Morales} \\ \vspace{4pt}
+  \small \textbf{Data Science \& Softwareentwicklung} \\ \vspace{5pt}
+  \small München $|$ +49 176 44218890 $|$ \href{mailto:daniela.morales.99@gmail.com}{daniela.morales.99@gmail.com} $|$ GitHub: \href{https://github.com/dmorales-data}{github.com/dmorales-data}
+\end{center}
+\vspace{-2pt}
+
+%----------EDUCATION----------
+\section{Studium}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Technische Universität München (TUM)}
+    {10/2025 -- heute}
+    {M.Sc. Data Science}
+    {München, Deutschland}
+  \resumeItemListStart
+    \resumeItem{Schwerpunkte: Maschinelles Lernen, Statistik.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Universidad Nacional de Colombia}
+    {08/2020 -- 06/2024}
+    {B.Sc. Computer Science}
+    {Kolumbien}
+  \resumeItemListStart
+    \resumeItem{Abschlussnote: GPA 3,6/4,0 (dt. Äquivalent: 1,4 nach Mod. Bayerischer Formel).}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------EXPERIENCE----------
+\section{Berufserfahrung}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {BrightMetrics GmbH}
+    {2025}
+    {Praktikantin Data Analytics}
+    {München, Deutschland}
+  \resumeItemListStart
+    \resumeItem{Durchführung von Datenanalysen im Marketing-Team mit Excel und SQL.}
+    \resumeItem{Erstellung von Dashboards zur Auswertung von Marketing-Kennzahlen.}
+    \resumeItem{Aufbereitung wöchentlicher Präsentationen für das Management.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Café Sonnenschein}
+    {2024 -- 2025}
+    {Servicekraft (Werkstudentin)}
+    {München, Deutschland}
+  \resumeItemListStart
+    \resumeItem{Betreuung von Gästen und Durchführung von Kassiertätigkeiten im laufenden Café-Betrieb.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------PROJECTS----------
+\section{Ausgewählte Projekte}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Sales Dashboard Web App} $|$ \emph{SQL, Power BI}}
+    {2025}
+  \resumeItemListStart
+    \resumeItem{Entwicklung eines Dashboards mit SQL und Power BI zur Visualisierung von Verkaufszahlen.}
+    \resumeItem{GitHub: \href{https://github.com/dmorales-data/sales-dashboard}{\texttt{github.com/dmorales-data/sales-dashboard}}}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------TECHNICAL SKILLS----------
+\section{Technische Kenntnisse}
+\small{
+\textbf{Programmiersprachen:} Python (sehr gute Kenntnisse), SQL (gute Kenntnisse).\\[2pt]
+
+\textbf{KI \& DevOps:} RAG und LLMs (gute Kenntnisse), Docker.\\[2pt]
+
+\textbf{BI \& Analyse:} Power BI, Microsoft Excel.
+}
+
+%----------LANGUAGES----------
+\section{Sprachen}
+\small{
+\textbf{Sprachen:} Spanisch (Muttersprache), Englisch (C1), Deutsch (B2).
+}
+
+\end{document}
